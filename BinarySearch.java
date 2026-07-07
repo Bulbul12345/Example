@@ -2,7 +2,7 @@
  public static void main(String[] args) {
     //nums = [-1, 0, 3, 5, 9, 12] search 9
     //find lower bound element which is grater than or equal to the target: 
-    //find first occurance of elemnt2 
+    //find first occurance of elemnt4 
     //find upper bound
     int arr[]={ 0, 3, 5, 9, 12};
     int target=5;
